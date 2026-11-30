@@ -1,0 +1,51 @@
+name: Feature request
+description: Suggest an improvement or a new capability.
+title: "feat: "
+labels: ["enhancement", "triage"]
+body:
+  - type: dropdown
+    id: verb
+    attributes:
+      label: Which verb does this serve?
+      options:
+        - Connect
+        - Monitor
+        - Optimise
+        - Maintain
+        - None of these / other
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is it for?
+      multiple: true
+      options:
+        - Installers and EPCs
+        - OEMs and device makers
+        - C&I owners and operators
+        - Distributors
+        - Home users
+        - Internal team
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard or impossible today? Describe the problem before the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: impact
+    attributes:
+      label: Energy and performance impact
+      description: Does this add page weight, background work, polling or third-party calls? How could it stay lean?

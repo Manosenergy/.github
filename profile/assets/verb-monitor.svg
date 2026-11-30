@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-labelledby="t d">
+<title id="t">02 MONITOR</title>
+<desc id="d">MONITOR: generation · storage · load</desc>
+<style>.mcurve{animation:mdraw 7s ease-in-out infinite}.scan{animation:scan 7s ease-in-out infinite}
+@keyframes mdraw{0%{stroke-dasharray:0 1.02}55%,100%{stroke-dasharray:1.02 0}}
+@keyframes scan{0%{transform:translateX(-130px)}55%{transform:translateX(130px)}100%{transform:translateX(130px);opacity:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{from{stroke-dasharray:0 1.02}to{stroke-dasharray:1.02 0}}
+@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.7}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes halo{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.pulse{fill:none;stroke-linecap:round}
+.tw{animation:tw 4.5s ease-in-out infinite}
+.mono{font-family:ui-monospace,'SF Mono',SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',Menlo,monospace}
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,'Noto Sans',sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pulse,.halo{display:none}}</style>
+<rect x=".5" y=".5" width="319" height="199" rx="14" fill="#0b0e14" stroke="#f1ebe1" stroke-opacity=".14"/>
+<text x="22" y="32" class="mono" font-size="11" letter-spacing="2" fill="#f4925e">02</text>
+<path d="M44 28.5H64" stroke="#f1ebe1" stroke-opacity=".25"/>
+<defs><linearGradient id="a" x1="0" y1="56" x2="0" y2="132" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8fd9b4" stop-opacity=".3"/><stop offset="1" stop-color="#8fd9b4" stop-opacity="0"/></linearGradient></defs><path d="M30 68H290" stroke="#f1ebe1" stroke-opacity=".07" stroke-dasharray="2 4"/><path d="M30 88H290" stroke="#f1ebe1" stroke-opacity=".07" stroke-dasharray="2 4"/><path d="M30 108H290" stroke="#f1ebe1" stroke-opacity=".07" stroke-dasharray="2 4"/><path d="M30 132.5H290" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M30 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M56 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M82 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M108 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M134 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M160 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M186 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M212 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M238 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M264 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M290 133v3" stroke="#f1ebe1" stroke-opacity=".3"/><path d="M30 132C92 132 116 56 160 56S228 132 290 132V132Z" fill="url(#a)"/><path class="mcurve" pathLength="1" d="M30 132C92 132 116 56 160 56S228 132 290 132" fill="none" stroke="#8fd9b4" stroke-width="2"/><g class="scan"><path d="M160 46V132" stroke="#f4925e" stroke-width="1.2"/><circle cx="160" cy="46" r="2.4" fill="#f4925e"/></g><circle class="tw" cx="262" cy="29" r="3" fill="#f4925e" style="animation-duration:1.6s"/><text x="270" y="32.5" class="mono" font-size="9" letter-spacing="1.5" fill="#f1ebe1" fill-opacity=".55">LIVE</text>
+<text x="22" y="166" class="mono" font-size="17" letter-spacing="4" fill="#f1ebe1">MONITOR</text>
+<text x="22" y="185" class="mono" font-size="10" letter-spacing="1" fill="#f1ebe1" fill-opacity=".5">generation · storage · load</text>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "schema": "manos-facts/1",
+  "last_verified": "2026-12-04",
+  "note": "Single source of truth for public facts about MANOS Energy. Every fact is on www.manosenergy.com. Nothing here is a forecast, a customer reference or a performance figure.",
+  "sources": {
+    "llms": { "title": "llms.txt", "url": "https://www.manosenergy.com/llms.txt" },
+    "business": { "title": "Business view", "url": "https://www.manosenergy.com/business/" },
+    "imprint": { "title": "Imprint", "url": "https://www.manosenergy.com/imprint-en.html" }
+  },
+  "company": {
+    "name": "MANOS Energy",
+    "legal_name": "MANOS Energy GmbH",
+    "location": "Unterhaching near Munich, Germany",
+    "what": "Builds software that connects, monitors, optimises and maintains solar and storage assets.",
+    "source": "llms"
+  },
+  "verbs": [
+    { "verb": "Connect", "text": "Inverters, batteries, meters, chargers, heat pumps and loggers report into one data model." },
+    { "verb": "Monitor", "text": "Every site live, with real-time alarms and push notifications." },
+    { "verb": "Optimise", "text": "Generation, storage and load read together, so energy is used when it is cheapest and cleanest." },
+    { "verb": "Maintain", "text": "Work orders, materials and service history in the same place as the alarm." }
+  ],
+  "verbs_source": "business",
+  "device_classes": ["Inverters", "Batteries", "Meters", "EV chargers", "Heat pumps", "Data loggers"],
+  "device_classes_note": "Device classes, not a brand list. Your specific models are checked in the first conversation.",
+  "device_classes_source": "business",
+  "audiences": ["Installers and EPCs", "Device manufacturers (OEMs)", "Commercial and industrial owners and operators", "Distributors"],
+  "audiences_source": "llms",
+  "products": [
+    {
+      "name": "UniEnergy",
+      "for": "energy businesses",
+      "platform": "iOS",
+      "status": "available on the App Store",
+      "what": "Monitoring of PV and storage sites and devices, O&M, material management, real-time alarms.",
+      "url": "https://apps.apple.com/app/unienergy/id6749041620"
+    },
+    {
+      "name": "Energy Ease",
+      "for": "homes",
+      "platform": "iOS",
+      "status": "available on the App Store",
+      "what": "Solar, battery and consumption in real time, smart control with dynamic electricity tariffs, reports.",
+      "url": "https://apps.apple.com/app/energy-ease/id6456747792"
+    }
+  ],
+  "products_source": "llms",
+  "not_published": ["prices", "customer names", "performance figures"],
+  "not_published_note": "Partnership terms are agreed in a conversation.",
+  "not_published_source": "llms",
+  "website_language": "English; a German version will follow.",
+  "links": [
+    { "title": "MANOS Energy website (Daybreak: one day over one rooftop, told as a scroll film)", "url": "https://www.manosenergy.com/" },
+    { "title": "Business view: what MANOS does, for whom, how a partnership starts", "url": "https://www.manosenergy.com/business/" },
+    { "title": "Playground: a simulated fleet of solar, storage and charging sites to run for one day in the browser", "url": "https://www.manosenergy.com/playground/" },
+    { "title": "Imprint (company details)", "url": "https://www.manosenergy.com/imprint-en.html" },
+    { "title": "llms.txt: short machine-readable summary of the website", "url": "https://www.manosenergy.com/llms.txt" },
+    { "title": "llms-full.txt: full text summary of the website", "url": "https://www.manosenergy.com/llms-full.txt" },
+    { "title": "MANOS Energy on GitHub", "url": "https://github.com/Manosenergy" }
+  ]
+}

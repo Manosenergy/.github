@@ -1,6 +1,6 @@
 # MANOS Energy: facts
 
-Last verified: 2026-12-04. Single source of truth for public facts about MANOS Energy, generated from `tools/facts-source.json` by `tools/build-facts.mjs`. Every fact is on [www.manosenergy.com](https://www.manosenergy.com/) and in its [llms.txt](https://www.manosenergy.com/llms.txt). Machine-readable copy: [facts.json](facts.json). When this file and the website differ, the website is correct and this file is out of date.
+Last verified: 2026-12-04. Single source of truth for public facts about MANOS Energy, generated from `tools/facts-source.json` by `tools/build-facts.mjs`. The facts come from the website's [llms.txt](https://www.manosenergy.com/llms.txt) and its [Business view](https://www.manosenergy.com/business/) (the four verbs and the device classes are from /business/; the company details are in the [Imprint](https://www.manosenergy.com/imprint-en.html)). Machine-readable copy: [facts.json](facts.json). When this file and the website differ, the website is correct and this file is out of date.
 
 ## Company
 
@@ -41,7 +41,7 @@ Source: [llms.txt](https://www.manosenergy.com/llms.txt)
 
 ## Not published
 
-MANOS Energy does not publish prices, customer names, performance figures. Partnership terms are agreed in a conversation.
+MANOS Energy does not publish prices, customer names or performance figures. Partnership terms are agreed in a conversation.
 
 ## Website language
 

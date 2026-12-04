@@ -1,0 +1,24 @@
+name: facts-check
+
+# README facts table, FACTS.md and facts.json must match tools/facts-source.json,
+# and the generator's tests must pass.
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Facts are in sync with the source
+        run: node tools/build-facts.mjs --check
+      - name: Generator tests
+        run: node --test tools/build-facts.test.mjs

@@ -70,7 +70,7 @@ Try it in the [Playground: a simulated fleet of solar, storage and charging site
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Manosenergy/.github/main/profile/assets/repo-map-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Manosenergy/.github/main/profile/assets/repo-map-light.svg">
-  <img src="https://raw.githubusercontent.com/Manosenergy/.github/main/profile/assets/repo-map-dark.svg" width="100%" alt="Repository map: one cell per repository in three areas. Foundations: .github, brand, handbook. Surfaces: manosenergy.com, partner-portal. Energy systems: device-connectors, energy-data-lab, infra.">
+  <img src="https://raw.githubusercontent.com/Manosenergy/.github/main/profile/assets/repo-map-dark.svg" width="100%" alt="Repository map: one cell per repository in three areas. Foundations: .github, brand, handbook. Surfaces: manosenergy.com, partner-portal. Energy systems: device-connectors, energy-data-lab, infra. The live cell is the public website.">
 </picture>
 
 | Repository | Area | Purpose |
@@ -84,7 +84,7 @@ Try it in the [Playground: a simulated fleet of solar, storage and charging site
 | `energy-data-lab` | Energy systems | Notebooks and models for monitoring and optimisation. |
 | `infra` | Energy systems | Hosting, CI and infrastructure as code. |
 
-<sub>Some repositories are private.</sub>
+<sub>Most repositories are private; the map shows how the work is organised.</sub>
 
 ## Official links
 
